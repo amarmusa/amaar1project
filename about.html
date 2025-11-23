@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Css & Html Template Two — About Us</title>
+
+  <!-- Render All Elements Normally -->
+  <link rel="stylesheet" href="../Css/normalize.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Library -->
+  <link rel="stylesheet" href="../Css/all.min.css">
+
+  <!-- Main Template CSS File (your custom styles) -->
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <!-- Start Header -->
+ <!-- ===== Header ===== -->
+<!-- ===== Responsive Header (No JS) ===== -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<header class="header header--responsive">
+  <div class="cont">
+    <a class="logo" href="index.html" aria-label="BagsCo">
+      <img src="logo.png" alt="BagsCo" width="96" height="48" />
+    </a>
+
+    <!-- Main menu toggle (hamburger) -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="togl" aria-hidden="true"><i class="fas fa-bars"></i></label>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+
+        <!-- Categories with its own mobile toggle -->
+        <li class="has-dropdown">
+          <a href="Categories.html">Categories</a>
+
+          <!-- Submenu toggle (phones only) -->
+          <input type="checkbox" id="dd-toggle" class="dd-toggle" aria-label="Open categories">
+          <label for="dd-toggle" class="dd-caret" aria-hidden="true">▾</label>
+
+          <!-- Use your existing mega content here -->
+          <ul class="mega-menu">
+            <li class="links"><a href="Backpacks.html"><i class="fa-solid fa-bag-shopping"></i> Backpacks</a></li>
+            <li class="links"><a href="Totes.html"><i class="fa-solid fa-bag-shopping"></i> Totes</a></li>
+            <li class="links"><a href="Messengers.html"><i class="fa-solid fa-bag-shopping"></i> Messengers</a></li>
+            <li class="links"><a href="Travel.html"><i class="fa-solid fa-bag-shopping"></i> Travel</a></li>
+          </ul>
+        </li>
+
+        
+        <li><a href="About.html">About</a></li>
+        <li><a href="Pricing.html">Pricing</a></li>
+        <li><a href="Faq.html">FAQ</a></li>
+        <li><a href="index1.html">Contact</a></li>
+        <li><a href="Gallary.html">Gallary</a></li>
+      </ul>
+
+      <div class="form" role="search" aria-label="Search">
+        <i class="fas fa-search"></i>
+      </div>
+    </nav>
+  </div>
+</header>
+  <!-- End Header -->
+
+  <!-- Start About (Bags brand copy) -->
+  <section class="about">
+    <div class="cont grid">
+      <div class="main-heading">
+        <h2>About Us</h2>
+        <p>
+          At <strong>BagsCo</strong>, we build bags for real life — crafted to last, designed to love.
+          From early sketches to the final stitch, we obsess over every detail so your everyday
+          carry stays organized: padded laptop sleeves, quick‑grab pockets, and weather‑ready
+          fabrics. Our mission is simple: make beautiful, functional bags that keep up with
+          work, travel, and study.
+        </p>
+        <ul class="pill-list">
+          <li>Purposeful Design</li>
+          <li>Weather‑Resistant</li>
+          <li>Repair‑Friendly</li>
+        </ul>
+      </div>
+      <div class="about-media">
+       <img src="imges/scs20.jpg" alt="Leather tote bag" loading="lazy" >
+      </div>
+    </div>
+  </section>
+  <!-- End About -->
+
+  <!-- Start Stats -->
+  <section class="stats">
+    <div class="cont">
+      <div class="box">
+        <i class="fas fa-mug-hot" aria-hidden="true"></i>
+        <div class="number">1,236</div>
+        <p>Coffee Drinks</p>
+      </div>
+      <div class="box">
+        <i class="fas fa-folder" aria-hidden="true"></i>
+        <div class="number">256</div>
+        <p>Completed Projects</p>
+      </div>
+      <div class="box">
+        <i class="fas fa-envelope" aria-hidden="true"></i>
+        <div class="number">1,743</div>
+        <p>Mail Sent</p>
+      </div>
+      <div class="box">
+        <i class="fas fa-trophy" aria-hidden="true"></i>
+        <div class="number">17</div>
+        <p>Awards Received</p>
+      </div>
+    </div>
+  </section>
+  <!-- End Stats -->
+
+  <!-- Start Skills / Mission -->
+  <section class="our-skills">
+    <div class="cont twocol">
+      <div class="test">
+        <h3>Our Mission</h3>
+        <p>
+          To deliver high‑quality, reliable, and forward‑thinking bags that meet the
+          evolving demands of our community. We combine technical fabrics with artisan
+          finishing to turn complex needs into simple, durable carry solutions.
+        </p>
+        <div class="box media-callout">
+          <img src="../Imges/Nas.JPG" alt="Detail of zipper" loading="lazy">
+          <div class="text">
+            <p><strong>Commitment to Innovation</strong> — DWR‑coated canvas, YKK zippers, weight‑balanced straps, and modular organizers.
+            </p>
+          </div>
+        </div>
+        <div class="box media-callout">
+          <img src="../Imges/Sas.png" alt="Organized bag interior" loading="lazy">
+          <div class="text">
+            <p><strong>Client‑Centric</strong> — Every bag is tailored for everyday use: campus, commute, or a red‑eye flight.
+            </p>
+          </div>
+        </div>
+        <ul class="bull">
+          <li></li>
+          <li class="active"></li>
+          <li></li>
+        </ul>
+      </div>
+      <div class="skills">
+        <h3>Craft Highlights</h3>
+        <p>Premium materials and smarter construction across the lineup.</p>
+        <div class="prog-holder">
+          <h4>Weather‑Resistance</h4>
+          <div class="prog"><span style="width: 90%" data-progress="90%"></span></div>
+        </div>
+        <div class="prog-holder">
+          <h4>Ergonomic Carry</h4>
+          <div class="prog"><span style="width: 85%" data-progress="85%"></span></div>
+        </div>
+        <div class="prog-holder">
+          <h4>Material Traceability</h4>
+          <div class="prog"><span style="width: 80%" data-progress="80%"></span></div>
+        </div>
+        <div class="prog-holder">
+          <h4>Repairability</h4>
+          <div class="prog"><span style="width: 90%" data-progress="90%"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Skills -->
+
+  <!-- Start Quote -->
+  <section class="quote">
+    <div class="cont">
+      <q>
+        Integrity — ethical practices and transparency in every product. Collaboration — partnering with customers and communities.
+        Sustainability — designing for longevity, efficiency, and minimal environmental impact.
+      </q>
+      <span>Our Values</span>
+    </div>
+  </section>
+  <!-- End Quote -->
+
+  <footer class="footer">
+  <div class="footer-container">
+    <!-- Logo & About -->
+    <section class="footer-section about" aria-label="About brand">
+      <img src="imges/ghost-high-resolution-logo (1).png" alt="Bag Brand Logo" class="footer-logo" loading="lazy" width="140" height="40">
+      <p>
+        Explore our latest collection of 
+      stylish and durable bags for every occasion.
+        Quality, comfort, and elegance — all in one place.
+      </p>
+    </section>
+
+    <!-- Product Images -->
+    <section class="footer-section gallery" aria-label="Bag gallery">
+      <h3>Our Services</h3>
+      <div class="footer-images">
+        <img src="imges/scs13.jpeg" alt="Leather tote bag" loading="lazy" width="200" height="150">
+        <img src="imges/scs14.jpeg" alt="Crossbody travel bag" loading="lazy" width="200" height="150">
+        <img src="imges/scs17.jpeg" alt="Urban backpack" loading="lazy" width="200" height="150">
+      </div>
+    </section>
+
+    <!-- Quick Links (اختياري) -->
+    <nav class="footer-section links" aria-label="Quick links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Shop All</a></li>
+        <li><a href="portfolio.html">New Arrivals</a></li>
+        <li><a href="services.html">Care & Warranty</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Social (صور فعلية) -->
+    <section class="footer-section social" aria-label="Follow us">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
+          <img src="imges/icons8-facebook-2.png" alt="Facebook" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
+          <img src="imges/icons8-instagram-3.png" alt="Instagram" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Twitter/X">
+          <img src="imges/icons8-twitterx-4.png" alt="Twitter/X" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="TikTok">
+          <img src="imges/icons8-tiktok-5.png" alt="TikTok" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="YouTube">
+          <img src="imges/Youtube_logo1.png" alt="YouTube" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Pinterest">
+          <img src="imges/icons8-pinterest-7.png" alt="Pinterest" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <img src="imges/icons8-whatsapp-6.png" alt="WhatsApp" loading="lazy" width="28" height="28">
+        </a>
+      </div>
+      <address class="store-info">
+        <strong>Bag Haven</strong><br>
+        Kabalagala, Kampala, Uganda<br>
+        <a href="mailto:support@baghaven.example">support@baghaven.example</a>
+      </address>
+    </section>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Bag Haven. All rights reserved.</p>
+    <ul class="legal">
+      <li><a href="#">Privacy</a></li>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Returns</a></li>
+    </ul>
+  </div>
+</footer>
+<!-- End Footer -->
+  <script>
+    // Mobile nav toggle
+    const btn = document.querySelector('.togl');
+    const list = document.querySelector('.nav-links');
+    if (btn && list) {
+      btn.addEventListener('click', () => {
+        const open = list.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+

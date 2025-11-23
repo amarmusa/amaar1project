@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Backpacks — BagsCo</title>
+
+  <!-- Fonts & Normalize -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/2.0.0/modern-normalize.min.css">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="style1.css">
+  <link rel="stylesheet" href="style.Css">
+
+  <script defer>
+    document.addEventListener('DOMContentLoaded', () => {
+      const file = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+      document.querySelectorAll('.nav-links a').forEach(a => {
+        const href = (a.getAttribute('href') || '').toLowerCase();
+        if (href === file) a.classList.add('active');
+      });
+      const btn = document.querySelector('.togl');
+      const list = document.querySelector('.nav-links');
+      if (btn && list) btn.addEventListener('click', () => {
+        const open = list.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.querySelectorAll('.has-dropdown > a').forEach(link => {
+        link.addEventListener('click', (e) => {
+          if (window.matchMedia('(max-width: 980px)').matches) {
+            e.preventDefault();
+            link.parentElement.classList.toggle('dd-open');
+          }
+        });
+      });
+    });
+  </script>
+</head>
+<body>
+   <!-- ===== Header ===== -->
+<!-- ===== Responsive Header (No JS) ===== -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<header class="header header--responsive">
+  <div class="cont">
+    <a class="logo" href="index.html" aria-label="BagsCo">
+      <img src="logo.png" alt="BagsCo" width="96" height="48" />
+    </a>
+
+    <!-- Main menu toggle (hamburger) -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="togl" aria-hidden="true"><i class="fas fa-bars"></i></label>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+
+        <!-- Categories with its own mobile toggle -->
+        <li class="has-dropdown">
+          <a href="Categories.html">Categories</a>
+
+          <!-- Submenu toggle (phones only) -->
+          <input type="checkbox" id="dd-toggle" class="dd-toggle" aria-label="Open categories">
+          <label for="dd-toggle" class="dd-caret" aria-hidden="true">▾</label>
+
+          <!-- Use your existing mega content here -->
+          <ul class="mega-menu">
+            <li class="links"><a href="Backpacks.html"><i class="fa-solid fa-bag-shopping"></i> Backpacks</a></li>
+            <li class="links"><a href="Totes.html"><i class="fa-solid fa-bag-shopping"></i> Totes</a></li>
+            <li class="links"><a href="Messengers.html"><i class="fa-solid fa-bag-shopping"></i> Messengers</a></li>
+            <li class="links"><a href="Travel.html"><i class="fa-solid fa-bag-shopping"></i> Travel</a></li>
+          </ul>
+        </li>
+
+        
+        <li><a href="About.html">About</a></li>
+        <li><a href="Pricing.html">Pricing</a></li>
+        <li><a href="Faq.html">FAQ</a></li>
+        <li><a href="index1.html">Contact</a></li>
+        <li><a href="Gallary.html">Gallary</a></li>
+      </ul>
+
+      <div class="form" role="search" aria-label="Search">
+        <i class="fas fa-search"></i>
+      </div>
+    </nav>
+  </div>
+</header>
+
+  <section class="cat-hero">
+    <div class="cont">
+      <h1>Backpacks</h1>
+      <p class="lead">Everyday, travel, and tech-ready backpacks built for comfort and capacity.</p>
+    </div>
+  </section>
+
+  <main class="cont product-grid">
+    <article class="picture-card">
+    <div class="about-media">
+        <img src="imges/scs9.jpg" alt="Leather tote bag" loading="lazy" width="300" height="200">
+      </div>
+
+      <h3>Everyday Pack 20L</h3>
+      <p>Streamlined design, padded straps, quick-access pocket.</p>
+    </article>
+
+    <article class="product-card">
+      <img src="imges/scs8.jpg" alt="Leather tote bag" loading="lazy" width="200" height="150">
+      <h3>Tech Pack 22L</h3>
+      <p>15&quot; laptop sleeve, cable garage, breathable back panel.</p>
+    </article>
+
+    <article class="product-card">
+     <img src="imges/scs21.jpg" alt="Leather tote bag" loading="lazy" width="150" height="100">
+      <h3>Travel Pack 30L</h3>
+      <p>Clamshell opening, compression straps, TSA-friendly.</p>
+    </article>
+  </main>
+
+    <!-- Start Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo & About -->
+    <section class="footer-section about" aria-label="About brand">
+       <!--<img src="imges/ghost-high-resolution-logo (1).png" alt="Bag Brand Logo" class="footer-logo" loading="lazy" width="140" height="40"> -->
+      <p>
+        Explore our latest collection of 
+      stylish and durable bags for every occasion.
+        Quality, comfort, and elegance — all in one place.
+      </p>
+    </section>
+
+    <!-- Product Images -->
+    <section class="footer-section gallery" aria-label="Bag gallery">
+      <h3>Our Services</h3>
+      <div class="footer-images">
+        <img src="imges/scs13.jpeg" alt="Leather tote bag" loading="lazy" width="200" height="150">
+        <img src="imges/scs14.jpeg" alt="Crossbody travel bag" loading="lazy" width="200" height="150">
+        <img src="imges/scs17.jpeg" alt="Urban backpack" loading="lazy" width="200" height="150">
+      </div>
+    </section>
+
+    <!-- Quick Links (اختياري) -->
+    <nav class="footer-section links" aria-label="Quick links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Shop All</a></li>
+        <li><a href="portfolio.html">New Arrivals</a></li>
+        <li><a href="services.html">Care & Warranty</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Social (صور فعلية) -->
+    <section class="footer-section social" aria-label="Follow us">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
+          <img src="imges/icons8-facebook-2.png" alt="Facebook" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
+          <img src="imges/icons8-instagram-3.png" alt="Instagram" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Twitter/X">
+          <img src="imges/icons8-twitterx-4.png" alt="Twitter/X" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="TikTok">
+          <img src="imges/icons8-tiktok-5.png" alt="TikTok" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="YouTube">
+          <img src="imges/Youtube_logo1.png" alt="YouTube" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Pinterest">
+          <img src="imges/icons8-pinterest-7.png" alt="Pinterest" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <img src="imges/icons8-whatsapp-6.png" alt="WhatsApp" loading="lazy" width="28" height="28">
+        </a>
+      </div>
+      <address class="store-info">
+        <strong>Bag Haven</strong><br>
+        Kabalagala, Kampala, Uganda<br>
+        <a href="mailto:support@baghaven.example">support@baghaven.example</a>
+      </address>
+    </section>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Bag Haven. All rights reserved.</p>
+    <ul class="legal">
+      <li><a href="#">Privacy</a></li>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Returns</a></li>
+    </ul>
+  </div>
+</footer>
+<!-- End Footer -->
+</body>
+</html>

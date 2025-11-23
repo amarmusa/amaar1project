@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Render All Elements Normally -->
+    <link rel="stylesheet" href="normalize.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="all.min.css">
+    <!-- Main Template Css File -->
+   <link rel="stylesheet" href="style.Css">
+    <link rel="stylesheet" href="style1.css">
+    <title>Css & Html Tamplate Two</title>
+ <!-- ===== Header ===== -->
+  <!-- ===== Header ===== -->
+<!-- ===== Responsive Header (No JS) ===== -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<header class="header header--responsive">
+  <div class="cont">
+    <a class="logo" hr  `1ef="index.html" aria-label="BagsCo">
+      <img src="logo.png" alt="BagsCo" width="96" height="48" />
+    </a>
+
+    <!-- Main menu toggle (hamburger) -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="togl" aria-hidden="true"><i class="fas fa-bars"></i></label>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+
+        <!-- Categories with its own mobile toggle -->
+        <li class="has-dropdown">
+          <a href="Categories.html">Categories</a>
+
+          <!-- Submenu toggle (phones only) -->
+          <input type="checkbox" id="dd-toggle" class="dd-toggle" aria-label="Open categories">
+          <label for="dd-toggle" class="dd-caret" aria-hidden="true">▾</label>
+
+          <!-- Use your existing mega content here -->
+          <ul class="mega-menu">
+            <li class="links"><a href="Backpacks.html"><i class="fa-solid fa-bag-shopping"></i> Backpacks</a></li>
+            <li class="links"><a href="Totes.html"><i class="fa-solid fa-bag-shopping"></i> Totes</a></li>
+            <li class="links"><a href="Messengers.html"><i class="fa-solid fa-bag-shopping"></i> Messengers</a></li>
+            <li class="links"><a href="Travel.html"><i class="fa-solid fa-bag-shopping"></i> Travel</a></li>
+          </ul>
+        </li>
+
+        
+        <li><a href="About.html">About</a></li>
+        <li><a href="Pricing.html">Pricing</a></li>
+        <li><a href="Faq.html">FAQ</a></li>
+        <li><a href="index1.html">Contact</a></li>
+        <li><a href="Gallary.html">Gallary</a></li>
+      </ul>
+
+      <div class="form" role="search" aria-label="Search">
+        <i class="fas fa-search"></i>
+      </div>
+    </nav>
+  </div>
+</header>
+  <!-- End Header -->
+  <!-- Hero -->
+  <section class="faq-hero">
+    <div class="cont"><br>
+      <h1>Frequently Asked Questions</h1>
+      <p class="lead">Quick answers about our bags, shipping, repairs, and more. Can’t find it? <a class="link" href="index1.html">Contact us</a>.</p>
+      <div class="faq-search">
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <input type="search" id="faqInput" placeholder="Search FAQ (e.g., warranty, laptop size)" aria-label="Search FAQ" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Sections -->
+  <main class="faq cont">
+
+    <aside class="faq-aside">
+      <h3>Categories</h3>
+      <ul class="faq-cats">
+        <li><a href="#general">General</a></li>
+        <li><a href="#shipping">Shipping</a></li>
+        <li><a href="#care">Care & Repairs</a></li>
+        <li><a href="#warranty">Warranty</a></li>
+        <li><a href="#orders">Orders & Payments</a></li>
+      </ul>
+    </aside>
+
+    <section class="faq-list">
+      <!-- General -->
+      <h2 id="general">General</h2>
+      <details>
+        <summary><span><i class="fas fa-circle-question"></i> What size laptop fits?</span></summary>
+        <div class="ans">Most backpacks fit up to 16" laptops in padded sleeves. Check product specs for exact measurements.</div>
+      </details>
+      <details>
+        <summary><span><i class="fas fa-water"></i> Are your bags waterproof?</span></summary>
+        <div class="ans">They’re weather‑resistant (DWR‑coated fabric + YKK zippers). In heavy rain, we recommend a rain cover.</div>
+      </details>
+
+      <!-- Shipping -->
+      <h2 id="shipping">Shipping</h2>
+      <details>
+        <summary><span><i class="fas fa-truck"></i> Do you ship internationally?</span></summary>
+        <div class="ans">Yes, to 50+ countries. Rates and times appear at checkout based on your address.</div>
+      </details>
+      <details>
+        <summary><span><i class="fas fa-clock"></i> How long does delivery take?</span></summary>
+        <div class="ans">Typically 2–5 business days domestically and 7–12 days internationally. You’ll get tracking via email.</div>
+      </details>
+
+      <!-- Care & Repairs -->
+      <h2 id="care">Care & Repairs</h2>
+      <details>
+        <summary><span><i class="fas fa-screwdriver-wrench"></i> Do you offer repairs?</span></summary>
+        <div class="ans">Yes. Register your bag and request parts, guides, or studio repairs. Many fixes are free within policy.</div>
+      </details>
+      <details>
+        <summary><span><i class="fas fa-soap"></i> How do I clean my bag?</span></summary>
+        <div class="ans">Spot‑clean with mild soap and cold water. Air‑dry only. Avoid bleach and high heat.</div>
+      </details>
+
+      <!-- Warranty -->
+      <h2 id="warranty">Warranty</h2>
+      <details>
+        <summary><span><i class="fas fa-shield"></i> What does the warranty cover?</span></summary>
+        <div class="ans">Manufacturing defects for the lifetime of the product. Normal wear and tear is covered by repairs.</div>
+      </details>
+
+      <!-- Orders & Payments -->
+      <h2 id="orders">Orders & Payments</h2>
+      <details>
+        <summary><span><i class="fas fa-receipt"></i> What payment methods do you accept?</span></summary>
+        <div class="ans">Major cards, mobile wallets, and PayPal where available.</div>
+      </details>
+      <details>
+        <summary><span><i class="fas fa-rotate-left"></i> What’s your return policy?</span></summary>
+        <div class="ans">30‑day returns in original condition. Start a return from your order confirmation email.</div>
+      </details>
+    </section>
+  </main>
+
+   <!-- Start Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo & About -->
+    <section class="footer-section about" aria-label="About brand">
+       <!--<img src="imges/ghost-high-resolution-logo (1).png" alt="Bag Brand Logo" class="footer-logo" loading="lazy" width="140" height="40"> -->
+      <p>
+        Explore our latest collection of 
+      stylish and durable bags for every occasion.
+        Quality, comfort, and elegance — all in one place.
+      </p>
+    </section>
+
+    <!-- Product Images -->
+    <section class="footer-section gallery" aria-label="Bag gallery">
+      <h3>Our Services</h3>
+      <div class="footer-images">
+        <img src="imges/scs13.jpeg" alt="Leather tote bag" loading="lazy" width="200" height="150">
+        <img src="imges/scs14.jpeg" alt="Crossbody travel bag" loading="lazy" width="200" height="150">
+        <img src="imges/scs17.jpeg" alt="Urban backpack" loading="lazy" width="200" height="150">
+      </div>
+    </section>
+
+    <!-- Quick Links (اختياري) -->
+    <nav class="footer-section links" aria-label="Quick links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Shop All</a></li>
+        <li><a href="portfolio.html">New Arrivals</a></li>
+        <li><a href="services.html">Care & Warranty</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Social (صور فعلية) -->
+    <section class="footer-section social" aria-label="Follow us">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
+          <img src="imges/icons8-facebook-2.png" alt="Facebook" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
+          <img src="imges/icons8-instagram-3.png" alt="Instagram" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Twitter/X">
+          <img src="imges/icons8-twitterx-4.png" alt="Twitter/X" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="TikTok">
+          <img src="imges/icons8-tiktok-5.png" alt="TikTok" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="YouTube">
+          <img src="imges/Youtube_logo1.png" alt="YouTube" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Pinterest">
+          <img src="imges/icons8-pinterest-7.png" alt="Pinterest" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <img src="imges/icons8-whatsapp-6.png" alt="WhatsApp" loading="lazy" width="28" height="28">
+        </a>
+      </div>
+      <address class="store-info">
+        <strong>Bag Haven</strong><br>
+        Kabalagala, Kampala, Uganda<br>
+        <a href="mailto:support@baghaven.example">support@baghaven.example</a>
+      </address>
+    </section>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Bag Haven. All rights reserved.</p>
+    <ul class="legal">
+      <li><a href="#">Privacy</a></li>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Returns</a></li>
+    </ul>
+  </div>
+</footer>
+<!-- End Footer -->
+  </footer>
+
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  // --- ACTIVE LINK HIGHLIGHT ---
+  const url = new URL(window.location.href);
+  // e.g. "Faq.html" or "index.html"
+  let file = url.pathname.split('/').pop();
+  if (!file || file === '/') file = 'index.html';
+  // remove query and hash, force lowercase for matching
+  file = file.split('?')[0].split('#')[0].toLowerCase();
+
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    const href = (a.getAttribute('href') || '').split('?')[0].split('#')[0].toLowerCase();
+    if (href === file) a.classList.add('active');
+  });
+
+  // --- MOBILE MENU TOGGLE ---
+  const btn = document.querySelector('.togl');
+  const list = document.querySelector('.nav-links');
+  if (btn && list) {
+    btn.addEventListener('click', () => {
+      const open = list.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+});
+</script>
+
+</body>
+</html>
+

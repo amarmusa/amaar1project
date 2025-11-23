@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BagsCo — Gallery</title>
+
+  <!-- Normalize & Fonts (optional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (optional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Your site styles -->
+ <link rel="stylesheet" href="style.Css">
+    <link rel="stylesheet" href="style1.css">
+    <title>Css & Html Tamplate Two</title>
+
+</head>
+<body>
+  <!-- Header -->
+  <header class="header header--responsive">
+  <div class="cont">
+    <a class="logo" href="index.html" aria-label="BagsCo">
+      <img src="logo.png" alt="BagsCo" width="96" height="48" />
+    </a>
+
+    <!-- Main menu toggle (hamburger) -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="togl" aria-hidden="true"><i class="fas fa-bars"></i></label>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+
+        <!-- Categories with its own mobile toggle -->
+        <li class="has-dropdown">
+          <a href="Categories.html">Categories</a>
+
+          <!-- Submenu toggle (phones only) -->
+          <input type="checkbox" id="dd-toggle" class="dd-toggle" aria-label="Open categories">
+          <label for="dd-toggle" class="dd-caret" aria-hidden="true">▾</label>
+
+          <!-- Use your existing mega content here -->
+          <ul class="mega-menu">
+            <li class="links"><a href="Backpacks.html"><i class="fa-solid fa-bag-shopping"></i> Backpacks</a></li>
+            <li class="links"><a href="Totes.html"><i class="fa-solid fa-bag-shopping"></i> Totes</a></li>
+            <li class="links"><a href="Messengers.html"><i class="fa-solid fa-bag-shopping"></i> Messengers</a></li>
+            <li class="links"><a href="Travel.html"><i class="fa-solid fa-bag-shopping"></i> Travel</a></li>
+          </ul>
+        </li>
+
+        
+        <li><a href="About.html">About</a></li>
+        <li><a href="Pricing.html">Pricing</a></li>
+        <li><a href="Faq.html">FAQ</a></li>
+        <li><a href="index1.html">Contact</a></li>
+        <li><a href="Gallary.html">Gallary</a></li>
+        
+      </ul>
+
+      <div class="form" role="search" aria-label="Search">
+        <i class="fas fa-search"></i>
+      </div>
+    </nav>
+  </div>
+</header>
+
+  <!-- Hero -->
+  <section class="price-hero">
+    <div class="cont">
+      <h1>Simple, transparent pricing</h1>
+      <p class="lead">Choose the perfect bag plan—free returns within 30 days.</p>
+      <div class="guarantee">
+        <i class="fas fa-shield"></i> 1-year limited warranty · Free repairs on manufacturing defects
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans -->
+  <main class="cont plans-grid">
+    <!-- Starter -->
+    <article class="plan-card">
+      <div class="plan-head">
+        <h3>Starter</h3>
+        <p>Everyday carry for light loads</p>
+      </div>
+      <div class="price">
+        <span class="amount">$39</span>
+        <span class="per">/ bag</span>
+      </div>
+      <ul class="features">
+        <li><i class="fas fa-check"></i> 12–14″ device sleeve</li>
+        <li><i class="fas fa-check"></i> Water-resistant fabric</li>
+        <li><i class="fas fa-check"></i> Quick-access pocket</li>
+        <li class="muted"><i class="fas fa-minus"></i> Luggage pass-through</li>
+      </ul>
+      <a class="btn-primary" href="#">Choose Starter</a>
+    </article>
+
+    <!-- Commuter (Best) -->
+    <article class="plan-card best">
+      <div class="badge">Best value</div>
+      <div class="plan-head">
+        <h3>Commuter</h3>
+        <p>Daily backpack for city life</p>
+      </div>
+      <div class="price">
+        <span class="amount">$69</span>
+        <span class="per">/ bag</span>
+      </div>
+      <ul class="features">
+        <li><i class="fas fa-check"></i> Padded 16″ laptop sleeve</li>
+        <li><i class="fas fa-check"></i> Air-mesh back panel</li>
+        <li><i class="fas fa-check"></i> YKK weather zippers</li>
+        <li><i class="fas fa-check"></i> Luggage pass-through</li>
+      </ul>
+      <a class="btn-primary" href="#">Choose Commuter</a>
+    </article>
+
+    <!-- Pro -->
+    <article class="plan-card">
+      <div class="plan-head">
+        <h3>Pro</h3>
+        <p>Max organization for power users</p>
+      </div>
+      <div class="price">
+        <span class="amount">$99</span>
+        <span class="per">/ bag</span>
+      </div>
+      <ul class="features">
+        <li><i class="fas fa-check"></i> 16″ sleeve + tablet pocket</li>
+        <li><i class="fas fa-check"></i> Modular organizer panel</li>
+        <li><i class="fas fa-check"></i> Side bottle pocket</li>
+        <li><i class="fas fa-check"></i> Weather-resistant shell</li>
+      </ul>
+      <a class="btn-primary" href="#">Choose Pro</a>
+    </article>
+  </main>
+
+  <!-- Add-ons -->
+  <section class="cont addons">
+    <h2>Popular add-ons</h2>
+    <div class="addons-grid">
+      <div class="addon">
+        <h4>Rain Cover</h4>
+        <p class="muted">Full-storm protection for heavy rain.</p>
+        <div class="addon-price">$12</div>
+      </div>
+      <div class="addon">
+        <h4>Camera Cube</h4>
+        <p class="muted">Protective dividers for camera gear.</p>
+        <div class="addon-price">$29</div>
+      </div>
+      <div class="addon">
+        <h4>Organizer Pouch</h4>
+        <p class="muted">Cables, cards, chargers—sorted.</p>
+        <div class="addon-price">$17</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="price-cta">
+    <div class="cont">
+      <h3>Need bulk or custom branding?</h3>
+      <p class="lead">We offer volume discounts and logo embossing for teams.</p>
+      <a class="btn-outline" href="index1.html">Contact Sales</a>
+    </div>
+  </section>
+
+       <!-- Start Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo & About -->
+    <section class="footer-section about" aria-label="About brand">
+       <!--<img src="imges/ghost-high-resolution-logo (1).png" alt="Bag Brand Logo" class="footer-logo" loading="lazy" width="140" height="40"> -->
+      <p>
+        Explore our latest collection of 
+      stylish and durable bags for every occasion.
+        Quality, comfort, and elegance — all in one place.
+      </p>
+    </section>
+
+    <!-- Product Images -->
+    <section class="footer-section gallery" aria-label="Bag gallery">
+      <h3>Our Services</h3>
+      <div class="footer-images">
+        <img src="imges/scs13.jpeg" alt="Leather tote bag" loading="lazy" width="200" height="150">
+        <img src="imges/scs14.jpeg" alt="Crossbody travel bag" loading="lazy" width="200" height="150">
+        <img src="imges/scs17.jpeg" alt="Urban backpack" loading="lazy" width="200" height="150">
+      </div>
+    </section>
+
+    <!-- Quick Links (اختياري) -->
+    <nav class="footer-section links" aria-label="Quick links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Shop All</a></li>
+        <li><a href="portfolio.html">New Arrivals</a></li>
+        <li><a href="services.html">Care & Warranty</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Social (صور فعلية) -->
+    <section class="footer-section social" aria-label="Follow us">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
+          <img src="imges/icons8-facebook-2.png" alt="Facebook" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
+          <img src="imges/icons8-instagram-3.png" alt="Instagram" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Twitter/X">
+          <img src="imges/icons8-twitterx-4.png" alt="Twitter/X" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="TikTok">
+          <img src="imges/icons8-tiktok-5.png" alt="TikTok" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="YouTube">
+          <img src="imges/Youtube_logo1.png" alt="YouTube" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Pinterest">
+          <img src="imges/icons8-pinterest-7.png" alt="Pinterest" loading="lazy" width="28" height="28">
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <img src="imges/icons8-whatsapp-6.png" alt="WhatsApp" loading="lazy" width="28" height="28">
+        </a>
+      </div>
+      <address class="store-info">
+        <strong>Bag Haven</strong><br>
+        Kabalagala, Kampala, Uganda<br>
+        <a href="mailto:support@baghaven.example">support@baghaven.example</a>
+      </address>
+    </section>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Bag Haven. All rights reserved.</p>
+    <ul class="legal">
+      <li><a href="#">Privacy</a></li>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Returns</a></li>
+    </ul>
+  </div>
+</footer>
+<!-- End Footer -->
+</body>
+</html>
